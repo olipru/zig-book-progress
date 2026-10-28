@@ -12,3 +12,7 @@ strings zijn bytes, niet altijd losse letters
 for (numbers) |number| om over de waarden te gaan
 continue = volgende, break = stoppen
 bij fn types op de parameters en de return zetten
+
+velden van een struct krijgen een type en kunnen een beginwaarde hebben
+self als pointer om de velden aan te passen
+switch moet alle gevallen van de enum afdekken
