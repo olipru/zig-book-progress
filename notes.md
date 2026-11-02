@@ -16,3 +16,8 @@ bij fn types op de parameters en de return zetten
 velden van een struct krijgen een type en kunnen een beginwaarde hebben
 self als pointer om de velden aan te passen
 switch moet alle gevallen van de enum afdekken
+
+alloc geeft een slice van de gevraagde lengte
+defer free bij het verlaten van de functie
+<< en >> schuiven bits op
+met & hou je alleen de bits over die je nodig hebt
