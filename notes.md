@@ -21,3 +21,7 @@ alloc geeft een slice van de gevraagde lengte
 defer free bij het verlaten van de functie
 << en >> schuiven bits op
 met & hou je alleen de bits over die je nodig hebt
+
+3 bytes worden 4 tekens
+met 1 byte over komt er == achteraan, met 2 bytes over =
+bij decoderen eerst de tekens terugzoeken in de tabel
